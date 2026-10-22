@@ -28,6 +28,38 @@
         "5173"
       ],
       "port": 5173
+    },
+    {
+      "name": "roadalyx-web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "/Users/hephaistos/Documents/Codex/TransTech_Assessment/web",
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "5174",
+        "--strictPort"
+      ],
+      "port": 5174
+    },
+    {
+      "name": "roadalyx-api",
+      "runtimeExecutable": "/Users/hephaistos/Documents/Codex/TransTech_Assessment/.venv/bin/python",
+      "runtimeArgs": [
+        "-m",
+        "uvicorn",
+        "roadalyx.api:app",
+        "--app-dir",
+        "/Users/hephaistos/Documents/Codex/TransTech_Assessment",
+        "--port",
+        "8000"
+      ],
+      "port": 8000,
+      "env": {
+        "ROADALYX_DATA": "/Users/hephaistos/Documents/Codex/TransTech_Assessment/data/processed/crashes.json.gz"
+      }
     }
   ]
 }
